@@ -25,6 +25,9 @@
  * Shortcut constant to the path of this file.
  */
 define( 'WP_ABILITIES_API_DIR', plugin_dir_path( __FILE__ ) );
-
+define( 'WP_ABILITIES_API_URL', plugin_dir_url( __FILE__ ) );
 
 require_once WP_ABILITIES_API_DIR . 'includes/bootstrap.php';
+
+// Create the memory table on activation.
+register_activation_hook( __FILE__, array( 'Jules_Memory', 'create_table' ) );
