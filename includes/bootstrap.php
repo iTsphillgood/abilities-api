@@ -44,3 +44,6 @@ if ( ! class_exists( 'WP_REST_Abilities_Init' ) ) {
 		add_action( 'rest_api_init', array( 'WP_REST_Abilities_Init', 'register_routes' ) );
 	}
 }
+
+// Load the Jules ability.
+require_once __DIR__ . '/jules-ability.php';
