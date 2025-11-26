@@ -44,3 +44,28 @@ if ( ! class_exists( 'WP_REST_Abilities_Init' ) ) {
 		add_action( 'rest_api_init', array( 'WP_REST_Abilities_Init', 'register_routes' ) );
 	}
 }
+
+// Load the Jules ability.
+require_once __DIR__ . '/jules-ability.php';
+
+// Load the context classes.
+require_once __DIR__ . '/context/class-jules-user-context.php';
+require_once __DIR__ . '/context/class-jules-site-context.php';
+require_once __DIR__ . '/context/class-jules-memory.php';
+
+// Instantiate the memory class.
+$jules_memory = new Jules_Memory();
+
+// Load the UI classes.
+require_once __DIR__ . '/ui/class-jules-everywhere.php';
+require_once __DIR__ . '/ui/class-jules-command-palette.php';
+
+// Instantiate the UI classes.
+new Jules_Everywhere();
+new Jules_Command_Palette();
+
+// Load the audit classes.
+require_once __DIR__ . '/audits/class-jules-proactive-audits.php';
+
+// Instantiate the audit classes.
+new Jules_Proactive_Audits();
