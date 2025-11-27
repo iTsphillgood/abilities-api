@@ -57,7 +57,8 @@
 		}
 	},
 	"require": {
-		"php": "^7.4 | ^8"
+		"php": "^7.4 | ^8",
+		"wordpress/php-ai-client": "^0.1.0"
 	},
 	"require-dev": {
 		"automattic/vipwpcs": "^3.0",
