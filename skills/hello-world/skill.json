@@ -1,0 +1,7 @@
+{
+    "name": "Hello World",
+    "description": "A simple Skill that greets the user.",
+    "prompts": [
+        "greet"
+    ]
+}
